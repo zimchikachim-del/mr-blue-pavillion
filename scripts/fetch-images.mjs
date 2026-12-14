@@ -17,21 +17,21 @@ const TMP_DIR = path.resolve('.tmp-images');
 
 const TARGETS = [
   { key: 'hero', query: 'nigerian jollof rice plate', w: 1600, h: 1200, minWidth: 1200 },
-  { key: 'story-1', query: 'nigerian restaurant cooking pot', w: 1000, h: 1250, minWidth: 900 },
+  { key: 'story-1', queries: ['nigerian woman cooking', 'african cooking pot fire', 'cooking soup pot africa'], w: 1000, h: 1250, minWidth: 700 },
   { key: 'story-2', query: 'african market spices pepper', w: 1000, h: 1000, minWidth: 800 },
   { key: 'jollof', query: 'jollof rice', w: 900, h: 700, minWidth: 700 },
   { key: 'egusi', query: 'egusi soup pounded yam', w: 900, h: 700, minWidth: 700 },
-  { key: 'suya', query: 'suya beef skewers grill', w: 900, h: 700, minWidth: 700 },
+  { key: 'suya', queries: ['suya', 'beef skewers grill', 'meat skewers barbecue'], w: 900, h: 700, minWidth: 500 },
   { key: 'peppersoup', query: 'pepper soup goat meat', w: 900, h: 700, minWidth: 700 },
-  { key: 'puffpuff', query: 'puff puff doughnut african snack', w: 900, h: 700, minWidth: 600 },
+  { key: 'puffpuff', queries: ['puff puff', 'fried dough balls', 'doughnut balls'], w: 900, h: 700, minWidth: 400 },
   { key: 'plantain', query: 'fried plantain dodo', w: 900, h: 700, minWidth: 600 },
-  { key: 'eforiro', query: 'efo riro spinach stew', w: 900, h: 700, minWidth: 600 },
-  { key: 'ofada', query: 'ofada rice local rice nigeria', w: 900, h: 700, minWidth: 600 },
+  { key: 'eforiro', queries: ['efo riro', 'spinach stew african', 'nigerian vegetable soup'], w: 900, h: 700, minWidth: 450 },
+  { key: 'ofada', queries: ['ofada rice', 'rice and stew nigeria', 'local rice plate'], w: 900, h: 700, minWidth: 450 },
   { key: 'moimoi', query: 'moi moi bean pudding', w: 900, h: 700, minWidth: 600 },
-  { key: 'akara', query: 'akara bean fritters', w: 900, h: 700, minWidth: 500 },
-  { key: 'grilledfish', query: 'grilled tilapia fish nigeria', w: 900, h: 700, minWidth: 600 },
+  { key: 'akara', queries: ['akara', 'bean fritters', 'acarajé fritters'], w: 900, h: 700, minWidth: 400 },
+  { key: 'grilledfish', queries: ['grilled tilapia', 'grilled fish plate', 'roast fish african'], w: 900, h: 700, minWidth: 450 },
   { key: 'zobo', query: 'zobo hibiscus drink', w: 900, h: 700, minWidth: 500 },
-  { key: 'chapman', query: 'chapman cocktail drink nigeria', w: 900, h: 700, minWidth: 500 },
+  { key: 'chapman', queries: ['chapman drink', 'fruit punch glass', 'red cocktail drink glass'], w: 900, h: 700, minWidth: 400 },
   { key: 'amala', query: 'amala ewedu soup', w: 900, h: 700, minWidth: 500 },
   { key: 'smallchops', query: 'small chops samosa spring rolls', w: 900, h: 700, minWidth: 500 },
 ];
@@ -96,8 +96,15 @@ async function main() {
 
   for (const target of targets) {
     try {
-      const results = await search(target.query);
-      const chosen = pick(results, target);
+      let chosen = null;
+      let usedQuery = target.query || '';
+      for (const query of target.queries || [target.query]) {
+        usedQuery = query;
+        const results = await search(query);
+        chosen = pick(results, target);
+        if (chosen) break;
+        await sleep(350);
+      }
       if (!chosen) {
         console.log(`SKIP ${target.key}: no candidate`);
         await sleep(400);
@@ -121,7 +128,7 @@ async function main() {
         out,
       ]);
       credits[target.key] = {
-        title: chosen.title || target.query,
+        title: chosen.title || usedQuery,
         creator: chosen.creator || 'Unknown',
         license: `${chosen.license || 'unknown'}${chosen.license_version ? ` ${chosen.license_version}` : ''}`,
         source: chosen.foreign_landing_url || chosen.url,

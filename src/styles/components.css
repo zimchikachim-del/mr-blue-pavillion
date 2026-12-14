@@ -69,9 +69,17 @@
 
 .brand__name {
   font-family: var(--font-display);
-  font-size: 1.5rem;
+  font-size: 1.22rem;
   font-weight: 600;
   letter-spacing: -0.01em;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+@media (min-width: 1024px) {
+  .brand__name {
+    font-size: 1.38rem;
+  }
 }
 
 .brand__sub {
@@ -216,7 +224,7 @@
 }
 
 .mobile-nav__top .brand__name {
-  font-size: 1.7rem;
+  font-size: 1.35rem;
   color: var(--cream-50);
 }
 
@@ -776,6 +784,17 @@
   color: var(--ink-3);
   text-align: center;
   line-height: 1.5;
+}
+
+.drawer__age {
+  padding: 0.55rem 0.7rem;
+  border-radius: var(--radius-xs);
+  background: var(--orange-100);
+  color: var(--orange-700);
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.45;
+  text-align: center;
 }
 
 .drawer__clear {

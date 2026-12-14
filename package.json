@@ -1,0 +1,13 @@
+{
+  "name": "asa-nigerian-kitchen",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Asa Nigerian Kitchen - modern African-inspired restaurant landing page with WhatsApp ordering",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server.js"
+  }
+}

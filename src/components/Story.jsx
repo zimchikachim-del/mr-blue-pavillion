@@ -4,7 +4,7 @@ import DishImage from './ui/DishImage.jsx';
 import SectionHeading from './ui/SectionHeading.jsx';
 
 const STATS = [
-  { value: '14 yrs', label: 'Cooking for Lagos' },
+  { value: '14 yrs', label: 'Cooking for Enugu' },
   { value: '100%', label: 'Fresh, daily market runs' },
   { value: '0', label: 'Artificial seasoning cubes' },
 ];
@@ -17,7 +17,7 @@ export default function Story() {
           <div className="story__photo story__photo--main">
             <DishImage
               src="/images/story-1.webp"
-              alt="A chef stirring a pot of stew in the Àsà kitchen"
+              alt="A chef stirring a pot of stew in the Mr Blue Pavilion kitchen"
               sizes="(max-width: 900px) 80vw, 40vw"
             />
           </div>
@@ -41,21 +41,22 @@ export default function Story() {
               <>
                 A family kitchen,
                 <br />
-                reimagined in Lekki.
+                reimagined in Enugu.
               </>
             }
           />
 
           <Reveal delay={80}>
             <p className="story__text">
-              Àsà began in 2011 as a Sunday pot of jollof shared with neighbours in Surulere. Three
-              generations later, we still cook the way our grandmothers insisted: real pepper, real
-              palm oil, and time — never shortcuts.
+              Mr Blue Pavilion began in 2011 as a Sunday pot of jollof shared with neighbours in
+              Uwani. Three generations later, we still cook the way our grandmothers insisted: real
+              pepper, real palm oil, and time — never shortcuts.
             </p>
             <p className="story__text">
-              Today our open kitchen in Lekki Phase 1 plates those same recipes with a modern hand.
+              Today our open kitchen at Ocean Oil plates those same recipes with a modern hand.
               Locally milled rice, fish from the morning market, spice blends ground in-house every
-              week. Familiar food, served with care and a little bit of Lagos shine.
+              week, and palm wine tapped fresh at dawn. Familiar food, served with care and a little
+              bit of Enugu shine.
             </p>
 
             <ul className="story__stats">

@@ -22,8 +22,8 @@ export default function MenuSection() {
         <div className="menu__head">
           <SectionHeading
             eyebrow="The menu"
-            title="Every dish, every price"
-            description="Tap a category, choose your quantity and build your order. We confirm everything on WhatsApp before the kitchen fires up."
+            title="Every dish and every pour"
+            description="Tap a category, choose your quantity and build your order — kitchen and bar together. We confirm everything on WhatsApp before the kitchen fires up."
           />
         </div>
 
@@ -51,8 +51,9 @@ export default function MenuSection() {
 
         <Reveal className="menu__note">
           <p>
-            <strong>Good to know:</strong> prices include VAT. Delivery from ₦1,500 within Lekki,
-            Ikoyi and Victoria Island. Pay by transfer, card or cash on delivery.
+            <strong>Good to know:</strong> prices include VAT and delivery starts at ₦1,500 across
+            Enugu metropolis. Beer, palm wine and spirits are strictly 18+ and a valid ID may be
+            requested on delivery. Pay by transfer, card or cash on delivery.
           </p>
           <a className="btn btn--whatsapp btn--sm" href={enquiryLink()} target="_blank" rel="noopener noreferrer">
             <WhatsAppIcon />

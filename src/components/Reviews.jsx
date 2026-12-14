@@ -17,7 +17,7 @@ export default function Reviews() {
         <SectionHeading
           align="center"
           eyebrow="Guest reviews"
-          title="Loved by Lagos, one plate at a time"
+          title="Loved by Enugu, one plate at a time"
           description="Real words from guests who order, dine and celebrate with us."
         />
 

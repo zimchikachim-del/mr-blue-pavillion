@@ -16,7 +16,7 @@ export default function Hero() {
         <div className="hero__photo">
           <DishImage
             src="/images/hero.webp"
-            alt="Smoky party jollof rice with grilled chicken, plated at Àsà Nigerian Kitchen"
+            alt="Smoky party jollof rice with grilled chicken, plated at Mr Blue Pavilion in Enugu"
             sizes="100vw"
             eager
           />
@@ -29,7 +29,7 @@ export default function Hero() {
         <div className="hero__copy">
           <p className="hero__eyebrow">
             <span className="hero__pill">
-              <PinIcon /> Lekki Phase 1 · Lagos
+              <PinIcon /> Ocean Oil · Enugu
             </span>
           </p>
 
@@ -38,8 +38,9 @@ export default function Hero() {
           </h1>
 
           <p className="hero__text">
-            Smoke-kissed jollof, hand-pounded yam, suya straight off the grill. Àsà is a modern
-            Nigerian kitchen where family recipes meet a warm, contemporary table.
+            Smoke-kissed jollof, hand-pounded yam, suya straight off the grill. Mr Blue Pavilion is
+            a modern Nigerian kitchen and palm-wine bar where family recipes meet cold beer and a
+            warm, contemporary table.
           </p>
 
           <div className="hero__actions">
@@ -68,8 +69,8 @@ export default function Hero() {
             </div>
             <span className="hero__proof-rule" aria-hidden="true" />
             <div className="hero__proof-item">
-              <span className="hero__proof-value">15+</span>
-              <span className="hero__proof-label">Nigerian classics</span>
+              <span className="hero__proof-value">24</span>
+              <span className="hero__proof-label">plates &amp; pours</span>
             </div>
             <span className="hero__proof-rule" aria-hidden="true" />
             <div className="hero__proof-item">
@@ -117,7 +118,7 @@ export default function Hero() {
           <div className="hero__seal" aria-hidden="true">
             <span>Est.</span>
             <strong>2011</strong>
-            <span>Lagos</span>
+            <span>Enugu</span>
           </div>
         </div>
       </div>

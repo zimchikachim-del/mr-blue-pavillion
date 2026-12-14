@@ -12,8 +12,8 @@ export default function Popular() {
         <SectionHeading
           align="center"
           eyebrow="Most ordered"
-          title="The plates Lagos keeps coming back for"
-          description="Four dishes that leave our kitchen more than any others — start here if it is your first visit."
+          title="The plates Enugu keeps coming back for"
+          description="Four favourites that leave our kitchen and bar more than any others — start here if it is your first visit."
         />
 
         <div className="popular__grid">

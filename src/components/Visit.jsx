@@ -14,7 +14,7 @@ export default function Visit() {
         <SectionHeading
           eyebrow="Find us"
           title="Come hungry, leave family"
-          description="Walk in for lunch, book the corner table for a birthday, or let us bring Àsà to your door."
+          description="Walk in for lunch, sit with a cold beer or a jug of palm wine, book the corner table for a birthday — or let us bring Mr Blue Pavilion to your door."
         />
 
         <div className="visit__layout">
@@ -78,13 +78,15 @@ export default function Visit() {
 
             <div className="visit__mini">
               <MailIcon />
-              <p>Private events: our team replies within the hour, seven days a week.</p>
+              <p>
+                Private events and bulk drinks: our team replies within the hour, seven days a week.
+              </p>
             </div>
           </Reveal>
 
           <Reveal className="visit__map" delay={100}>
             <iframe
-              title={`Map showing ${RESTAURANT.name} in Lekki, Lagos`}
+              title={`Map showing ${RESTAURANT.name} at Ocean Oil, Enugu`}
               src={mapsEmbed}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

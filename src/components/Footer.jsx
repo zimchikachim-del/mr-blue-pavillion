@@ -24,12 +24,13 @@ export default function Footer() {
               </svg>
             </span>
             <span className="brand__text">
-              <span className="brand__name">Àsà</span>
-              <span className="brand__sub">Nigerian Kitchen</span>
+              <span className="brand__name">Mr Blue Pavilion</span>
+              <span className="brand__sub">Kitchen &amp; Bar</span>
             </span>
           </a>
           <p className="site-footer__tag">
-            Modern Nigerian food, cooked the way home taught us. Lekki Phase 1, Lagos.
+            Modern Nigerian food and a properly stocked bar, cooked the way home taught us. Ocean
+            Oil, Enugu.
           </p>
           <a className="btn btn--whatsapp btn--sm" href={enquiryLink()} target="_blank" rel="noopener noreferrer">
             <WhatsAppIcon />
@@ -82,6 +83,9 @@ export default function Footer() {
       <div className="container site-footer__bottom">
         <p>
           © {new Date().getFullYear()} {RESTAURANT.name}. All rights reserved.
+        </p>
+        <p className="site-footer__age">
+          Strictly 18+ for beer, palm wine and spirits. Please drink responsibly.
         </p>
         <p className="site-footer__credit">
           Food photography sourced from openly licensed collections (CC BY / CC BY-SA) via

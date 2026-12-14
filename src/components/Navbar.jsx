@@ -34,7 +34,7 @@ export default function Navbar() {
   return (
     <header className={`site-header ${scrolled ? 'site-header--scrolled' : ''}`.trim()}>
       <div className="container site-header__inner">
-        <a className="brand" href="#top" aria-label="Àsà Nigerian Kitchen — home">
+        <a className="brand" href="#top" aria-label="Mr Blue Pavilion — home">
           <span className="brand__mark" aria-hidden="true">
             <svg viewBox="0 0 48 48" role="presentation">
               <path d="M24 6c5.4 0 9 4.3 9 9.6 0 4-2.2 6.6-4.6 8.4H19.6C17.2 22.2 15 19.6 15 15.6 15 10.3 18.6 6 24 6Z" />
@@ -43,8 +43,8 @@ export default function Navbar() {
             </svg>
           </span>
           <span className="brand__text">
-            <span className="brand__name">Àsà</span>
-            <span className="brand__sub">Nigerian Kitchen</span>
+            <span className="brand__name">Mr Blue Pavilion</span>
+            <span className="brand__sub">Kitchen &amp; Bar</span>
           </span>
         </a>
 
@@ -82,7 +82,7 @@ export default function Navbar() {
 
       <div className={`mobile-nav ${mobileOpen ? 'is-open' : ''}`.trim()} id="mobile-nav" aria-hidden={!mobileOpen}>
         <div className="mobile-nav__top">
-          <span className="brand__name">Àsà</span>
+          <span className="brand__name">Mr Blue Pavilion</span>
           <button type="button" className="icon-btn" onClick={() => setMobileOpen(false)} aria-label="Close menu">
             <CloseIcon />
           </button>

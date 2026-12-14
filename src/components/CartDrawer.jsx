@@ -2,13 +2,15 @@ import { useEffect } from 'react';
 import { CloseIcon, TrashIcon, WhatsAppIcon, BagIcon } from './Icons.jsx';
 import DishImage from './ui/DishImage.jsx';
 import QuantityStepper from './ui/QuantityStepper.jsx';
-import { formatNaira, orderLink } from '../lib/order.js';
+import { dishById, formatNaira, orderLink } from '../lib/order.js';
+import { RESTAURANT } from '../data/menu.js';
 import { useCart } from '../context/CartContext.jsx';
 
 export default function CartDrawer() {
   const { lines, isOpen, closeCart, setQuantity, remove, clear, count, subtotal } = useCart();
   const checkoutHref = orderLink(lines);
   const empty = lines.length === 0;
+  const hasAlcohol = lines.some((line) => dishById(line.id)?.ageRestricted);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -37,7 +39,7 @@ export default function CartDrawer() {
           <div>
             <p className="drawer__kicker">Your order</p>
             <h2 className="drawer__title" id="cart-title">
-              Àsà basket
+              Mr Blue basket
             </h2>
             <p className="drawer__count">
               {empty
@@ -126,10 +128,12 @@ export default function CartDrawer() {
           )}
 
           <p className="drawer__hint">
-            Opens WhatsApp with your meals, quantities and total ready to send.
+            Opens WhatsApp with your meals, drinks, quantities and total ready to send.
             <br />
-            Delivery from ₦1,500 within Lekki, Ikoyi &amp; VI.
+            Delivery from ₦1,500 across Enugu metropolis.
           </p>
+
+          {hasAlcohol ? <p className="drawer__age">{RESTAURANT.ageNote}</p> : null}
 
           {empty ? null : (
             <button type="button" className="drawer__clear" onClick={clear}>

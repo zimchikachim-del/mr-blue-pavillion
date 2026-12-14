@@ -28,16 +28,18 @@ export function buildOrderMessage(lines) {
   );
   const total = lines.reduce((sum, line) => sum + line.price * line.quantity, 0);
   const count = lines.reduce((sum, line) => sum + line.quantity, 0);
+  const hasAlcohol = lines.some((line) => dishById(line.id)?.ageRestricted);
 
   return [
     `*New order — ${RESTAURANT.name}*`,
     '',
-    'Hello Àsà! I would like to order:',
+    `Hello ${RESTAURANT.shortName}! I would like to order:`,
     '',
     ...rows,
     '',
     `*Total: ${formatNaira(total)}*`,
     `${count} item${count === 1 ? '' : 's'}`,
+    ...(hasAlcohol ? ['', 'Contains alcohol — 18+ only, ID may be requested on delivery.'] : []),
     '',
     'Name:',
     'Delivery address / Pickup:',

@@ -10,7 +10,7 @@ import {
 } from 'react';
 import { DISHES } from '../data/menu.js';
 
-const STORAGE_KEY = 'asa-cart-v1';
+const STORAGE_KEY = 'mr-blue-cart-v1';
 const CartContext = createContext(null);
 
 function readStored() {

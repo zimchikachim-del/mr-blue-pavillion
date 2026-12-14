@@ -10,7 +10,7 @@ export default function DishImage({ src, alt, className = '', sizes = '(max-widt
   if (failed) {
     return (
       <div className={`dish-image dish-image--fallback ${className}`.trim()} role="img" aria-label={alt}>
-        <span aria-hidden="true">Àsà</span>
+        <span aria-hidden="true">Mr Blue</span>
       </div>
     );
   }

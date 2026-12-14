@@ -12,5 +12,54 @@
     "license": "by-sa 4.0",
     "source": "https://commons.wikimedia.org/w/index.php?curid=130215097",
     "file": "/images/smallchops.webp"
+  },
+  "story-1": {
+    "title": "Woman cooking food, Nigeria",
+    "creator": "Unknown",
+    "license": "by 4.0",
+    "source": "https://wellcomecollection.org/works/x3jqbmzp",
+    "file": "/images/story-1.webp"
+  },
+  "puffpuff": {
+    "title": "Puff puff pass",
+    "creator": "Alaska Carter",
+    "license": "by 2.0",
+    "source": "https://www.flickr.com/photos/69964167@N07/6701794235",
+    "file": "/images/puffpuff.webp"
+  },
+  "eforiro": {
+    "title": "Efo Riro with fried mackerel fishes and roasted cowskin",
+    "creator": "Bukky658",
+    "license": "by-sa 4.0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=103266516",
+    "file": "/images/eforiro.webp"
+  },
+  "ofada": {
+    "title": "Plain Ofada Rice",
+    "creator": "Semmy1960",
+    "license": "by-sa 4.0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=117789327",
+    "file": "/images/ofada.webp"
+  },
+  "akara": {
+    "title": "AKARA",
+    "creator": "Linason Blessing",
+    "license": "by-sa 4.0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=102907742",
+    "file": "/images/akara.webp"
+  },
+  "grilledfish": {
+    "title": "Grilled Tilapia Ghana",
+    "creator": "Muntaka Chasant",
+    "license": "by-sa 4.0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=36046234",
+    "file": "/images/grilledfish.webp"
+  },
+  "chapman": {
+    "title": "Interior of Snack Bar, Keno City, Yukon",
+    "creator": "Arthur Chapman",
+    "license": "by 2.0",
+    "source": "https://www.flickr.com/photos/32005048@N06/3895421968",
+    "file": "/images/chapman.webp"
   }
 }

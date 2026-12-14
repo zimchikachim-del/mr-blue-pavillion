@@ -68,5 +68,33 @@
     "license": "by-sa 2.0",
     "source": "https://www.flickr.com/photos/80854685@N08/23755559073",
     "file": "/images/suya.webp"
+  },
+  "beer": {
+    "title": "Ottakringer Beer",
+    "creator": "kawanet",
+    "license": "by 2.0",
+    "source": "https://www.flickr.com/photos/50902562@N00/3814220762",
+    "file": "/images/beer.webp"
+  },
+  "stout": {
+    "title": "beers",
+    "creator": "uberculture",
+    "license": "by 2.0",
+    "source": "https://www.flickr.com/photos/69745777@N00/201746278",
+    "file": "/images/stout.webp"
+  },
+  "palmwine": {
+    "title": "Palm wine",
+    "creator": "secretlondon123",
+    "license": "by-sa 2.0",
+    "source": "https://www.flickr.com/photos/25834786@N03/2854616748",
+    "file": "/images/palmwine.webp"
+  },
+  "wine": {
+    "title": "Moycullen - Celtic Crystal - Clear ^ Red Wine Bottle ^ Glasses - geograph.org.uk - 3104643",
+    "creator": "Suzanne Mischyshyn",
+    "license": "by-sa 2.0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=114523293",
+    "file": "/images/wine.webp"
   }
 }

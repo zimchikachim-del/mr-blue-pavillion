@@ -21,7 +21,7 @@ const TARGETS = [
   { key: 'story-2', query: 'african market spices pepper', w: 1000, h: 1000, minWidth: 800 },
   { key: 'jollof', query: 'jollof rice', w: 900, h: 700, minWidth: 700 },
   { key: 'egusi', query: 'egusi soup pounded yam', w: 900, h: 700, minWidth: 700 },
-  { key: 'suya', queries: ['suya', 'beef skewers grill', 'meat skewers barbecue'], w: 900, h: 700, minWidth: 500 },
+  { key: 'suya', queries: ['suya', 'barbecue skewers', 'grilled meat skewers', 'kebab skewers grill'], w: 900, h: 700, minWidth: 450 },
   { key: 'peppersoup', query: 'pepper soup goat meat', w: 900, h: 700, minWidth: 700 },
   { key: 'puffpuff', queries: ['puff puff', 'fried dough balls', 'doughnut balls'], w: 900, h: 700, minWidth: 400 },
   { key: 'plantain', query: 'fried plantain dodo', w: 900, h: 700, minWidth: 600 },
@@ -31,7 +31,7 @@ const TARGETS = [
   { key: 'akara', queries: ['akara', 'bean fritters', 'acarajé fritters'], w: 900, h: 700, minWidth: 400 },
   { key: 'grilledfish', queries: ['grilled tilapia', 'grilled fish plate', 'roast fish african'], w: 900, h: 700, minWidth: 450 },
   { key: 'zobo', query: 'zobo hibiscus drink', w: 900, h: 700, minWidth: 500 },
-  { key: 'chapman', queries: ['chapman drink', 'fruit punch glass', 'red cocktail drink glass'], w: 900, h: 700, minWidth: 400 },
+  { key: 'chapman', queries: ['fruit punch glass', 'cocktail drink glass', 'hibiscus iced tea glass', 'soda drink glass'], w: 900, h: 700, minWidth: 400 },
   { key: 'amala', query: 'amala ewedu soup', w: 900, h: 700, minWidth: 500 },
   { key: 'smallchops', query: 'small chops samosa spring rolls', w: 900, h: 700, minWidth: 500 },
 ];

@@ -89,7 +89,12 @@ async function main() {
     credits = {};
   }
 
-  for (const target of TARGETS) {
+  // `--only a,b,c` limits the run to specific keys (used to top up images).
+  const onlyArg = process.argv.find((arg) => arg.startsWith('--only='));
+  const only = onlyArg ? onlyArg.slice('--only='.length).split(',').map((s) => s.trim()) : [];
+  const targets = only.length ? TARGETS.filter((target) => only.includes(target.key)) : TARGETS;
+
+  for (const target of targets) {
     try {
       const results = await search(target.query);
       const chosen = pick(results, target);

@@ -1,19 +1,21 @@
 export const RESTAURANT = {
-  name: 'Àsà Nigerian Kitchen',
-  shortName: 'Àsà',
+  name: 'Mr Blue Pavilion',
+  shortName: 'Mr Blue',
   tagline: 'Taste the soul of Nigeria',
   phoneDisplay: '+234 803 593 5314',
   phone: '+2348035935314',
   whatsapp: '2348035935314',
-  email: 'hello@asakitchen.ng',
-  addressLines: ['24 Admiralty Way', 'Lekki Phase 1, Lagos', 'Nigeria'],
-  mapsQuery: '24 Admiralty Way, Lekki Phase 1, Lagos, Nigeria',
+  email: 'hello@mrbluepavilion.ng',
+  addressLines: ['Ocean Oil', 'Enugu', 'Enugu State, Nigeria'],
+  mapsQuery: 'Ocean Oil, Enugu, Enugu State, Nigeria',
   hours: [
-    { days: 'Monday – Thursday', time: '11:00 — 22:00' },
-    { days: 'Friday – Saturday', time: '11:00 — 23:00' },
-    { days: 'Sunday', time: '12:00 — 21:00' },
+    { days: 'Monday – Thursday', time: '11:00 — 23:00' },
+    { days: 'Friday – Saturday', time: '11:00 — 02:00' },
+    { days: 'Sunday', time: '12:00 — 22:00' },
   ],
-  deliveryNote: 'Delivery within Lekki, Ikoyi & Victoria Island · 35–50 min',
+  deliveryNote: 'Delivery across Enugu metropolis · 30–45 min',
+  ageNote:
+    'Beer, palm wine and spirits are sold to guests 18 and over. A valid ID may be requested on delivery.',
 };
 
 export const CATEGORIES = [
@@ -21,7 +23,9 @@ export const CATEGORIES = [
   { id: 'soups', label: 'Soups & Swallows' },
   { id: 'grill', label: 'Grill & Suya' },
   { id: 'chops', label: 'Small Chops' },
-  { id: 'drinks', label: 'Drinks' },
+  { id: 'beer', label: 'Beers & Stout' },
+  { id: 'palmwine', label: 'Palm Wine & Spirits' },
+  { id: 'drinks', label: 'Soft Drinks' },
 ];
 
 export const DISHES = [
@@ -81,7 +85,7 @@ export const DISHES = [
     id: 'amala-ewedu',
     name: 'Amala & Ewedu',
     description:
-      'Smooth yam-flour amala with ewedu, gbegiri and a rich goat-meat stew. A true Lagos classic.',
+      'Smooth yam-flour amala with ewedu, gbegiri and a rich goat-meat stew. A true south-west classic.',
     price: 5800,
     category: 'soups',
     image: '/images/amala.webp',
@@ -190,6 +194,161 @@ export const DISHES = [
     time: '15 min',
     popular: false,
   },
+
+  /* ---------------------------------------------------------------- *
+   * Bar — beers, stout and palm wine. 18+ only.
+   * ---------------------------------------------------------------- */
+  {
+    id: 'star-lager',
+    name: 'Star Lager (Bottle)',
+    description:
+      'Nigeria’s original lager since 1949 — crisp, lightly hopped and served straight from the crate, ice cold.',
+    price: 1500,
+    category: 'beer',
+    image: '/images/beer.webp',
+    tags: ['18+', 'Ice cold'],
+    spice: 0,
+    time: '2 min',
+    popular: true,
+    ageRestricted: true,
+  },
+  {
+    id: 'gulder-lager',
+    name: 'Gulder Lager (Bottle)',
+    description: 'Full-bodied golden lager with a soft malt finish. A South-East favourite.',
+    price: 1600,
+    category: 'beer',
+    image: '/images/beer.webp',
+    tags: ['18+'],
+    spice: 0,
+    time: '2 min',
+    popular: false,
+    ageRestricted: true,
+  },
+  {
+    id: 'trophy-lager',
+    name: 'Trophy Lager (Bottle)',
+    description: 'Easy-drinking lager brewed with local sorghum — light, smooth and refreshing.',
+    price: 1400,
+    category: 'beer',
+    image: '/images/beer.webp',
+    tags: ['18+'],
+    spice: 0,
+    time: '2 min',
+    popular: false,
+    ageRestricted: true,
+  },
+  {
+    id: 'heineken',
+    name: 'Heineken (Bottle)',
+    description: 'Crisp premium lager with a clean bitter edge, poured cold from the bar fridge.',
+    price: 2000,
+    category: 'beer',
+    image: '/images/beer.webp',
+    tags: ['18+'],
+    spice: 0,
+    time: '2 min',
+    popular: false,
+    ageRestricted: true,
+  },
+  {
+    id: 'guinness-stout',
+    name: 'Guinness Foreign Extra',
+    description:
+      'Bold, dark and roasty with that unmistakable Guinness bite — the classic after-grill bottle.',
+    price: 2300,
+    category: 'beer',
+    image: '/images/stout.webp',
+    tags: ['18+'],
+    spice: 0,
+    time: '2 min',
+    popular: false,
+    ageRestricted: true,
+  },
+  {
+    id: 'legend-stout',
+    name: 'Legend Extra Stout',
+    description: 'Rich chocolate-and-coffee stout with a smooth, malty body. Best shared with suya.',
+    price: 2000,
+    category: 'beer',
+    image: '/images/stout.webp',
+    tags: ['18+'],
+    spice: 0,
+    time: '2 min',
+    popular: false,
+    ageRestricted: true,
+  },
+  {
+    id: 'palm-wine-jug',
+    name: 'Fresh Palm Wine (1 Litre)',
+    description:
+      'Tapped fresh from the raffia palm each morning and delivered chilled in a sealed jug. Slightly sweet, lightly fizzy.',
+    price: 2800,
+    category: 'palmwine',
+    image: '/images/palmwine.webp',
+    tags: ['18+', 'Fresh today'],
+    spice: 0,
+    time: '5 min',
+    popular: true,
+    ageRestricted: true,
+  },
+  {
+    id: 'palm-wine-cup',
+    name: 'Chilled Palm Wine (500ml)',
+    description: 'Half-litre calabash serving of today’s palm wine — perfect with pepper soup.',
+    price: 1600,
+    category: 'palmwine',
+    image: '/images/palmwine.webp',
+    tags: ['18+'],
+    spice: 0,
+    time: '5 min',
+    popular: false,
+    ageRestricted: true,
+  },
+  {
+    id: 'ogogoro',
+    name: 'Ogogoro Shot (25cl)',
+    description:
+      'Local kai kai distilled from raffia palm — strong, clean and warming. Served with a chaser.',
+    price: 1800,
+    category: 'palmwine',
+    image: '/images/palmwine.webp',
+    tags: ['18+', 'Strong'],
+    spice: 0,
+    time: '3 min',
+    popular: false,
+    ageRestricted: true,
+  },
+  {
+    id: 'orijin',
+    name: 'Orijin Bitters (Bottle)',
+    description: 'Herbal blend of African fruits, roots and bitters. A mellow, sweet-sour bottle.',
+    price: 1900,
+    category: 'palmwine',
+    image: '/images/stout.webp',
+    tags: ['18+'],
+    spice: 0,
+    time: '2 min',
+    popular: false,
+    ageRestricted: true,
+  },
+  {
+    id: 'red-wine',
+    name: 'Chamdor Red Wine (75cl)',
+    description: 'Smooth, fruity red for the table — served with a bottle opener and glasses.',
+    price: 7500,
+    category: 'palmwine',
+    image: '/images/wine.webp',
+    tags: ['18+'],
+    spice: 0,
+    time: '5 min',
+    popular: false,
+    ageRestricted: true,
+  },
+
+  /* ---------------------------------------------------------------- *
+   * Soft drinks
+   * ---------------------------------------------------------------- */
   {
     id: 'zobo',
     name: 'Chilled Zobo',
@@ -204,8 +363,8 @@ export const DISHES = [
   },
   {
     id: 'chapman',
-    name: 'Lagos Chapman',
-    description: 'The classic Lagos mocktail — blackcurrant, citrus, bitters and cucumber.',
+    name: 'Chapman Punch',
+    description: 'The classic Nigerian mocktail — blackcurrant, citrus, bitters and cucumber.',
     price: 1500,
     category: 'drinks',
     image: '/images/chapman.webp',
@@ -216,55 +375,60 @@ export const DISHES = [
   },
 ];
 
-export const POPULAR_IDS = ['party-jollof', 'beef-suya', 'egusi-pounded-yam', 'small-chops-platter'];
+export const POPULAR_IDS = [
+  'party-jollof',
+  'beef-suya',
+  'egusi-pounded-yam',
+  'palm-wine-jug',
+];
 
 export const REVIEWS = [
   {
     name: 'Adaeze O.',
-    role: 'Lekki Phase 1',
+    role: 'Independence Layout',
     rating: 5,
     quote:
       'The jollof tastes like my mother’s Sunday pot — smoke, pepper, everything. I ordered for eight people and it arrived hot and beautifully packed.',
   },
   {
     name: 'Tunde A.',
-    role: 'Ikoyi',
+    role: 'GRA, Enugu',
     rating: 5,
     quote:
       'Suya here is dangerously good. The yaji has that real northern kick and the meat is never dry. My Friday ritual now.',
   },
   {
     name: 'Chiamaka N.',
-    role: 'Victoria Island',
+    role: 'New Haven',
     rating: 5,
     quote:
-      'Egusi and pounded yam arrived still steaming. The WhatsApp ordering took me under a minute — no app, no stress.',
+      'Egusi and pounded yam arrived still steaming, and the fresh palm wine is the real deal. The WhatsApp ordering took me under a minute.',
   },
   {
     name: 'Ibrahim S.',
-    role: 'Yaba',
+    role: 'Thinkers Corner',
     rating: 4,
     quote:
       'Portions are generous and the space is gorgeous — palm green walls, warm lighting, lovely staff. The pepper soup is a must.',
   },
   {
     name: 'Funmi B.',
-    role: 'Lagos Island',
+    role: 'Uwani',
     rating: 5,
     quote:
       'We booked the private corner for a birthday. They handled everything, and the small chops platter disappeared in minutes.',
   },
   {
     name: 'Kelechi E.',
-    role: 'Ajah',
+    role: 'Abakpa Nike',
     rating: 5,
     quote:
-      'Finally a place that respects amala and ewedu. Tastes homemade, plates like a fine-dining restaurant.',
+      'Finally a place that respects amala and ewedu. Tastes homemade, plates like a fine-dining restaurant — and the bar is properly stocked.',
   },
 ];
 
 export const GALLERY = [
-  { src: '/images/story-1.webp', alt: 'Chef stirring a pot of stew in the Àsà kitchen' },
+  { src: '/images/story-1.webp', alt: 'Chef stirring a pot of stew in the Mr Blue Pavilion kitchen' },
   { src: '/images/story-2.webp', alt: 'Nigerian spices and peppers on a wooden table' },
   { src: '/images/jollof.webp', alt: 'A plate of smoky party jollof rice' },
 ];

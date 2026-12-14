@@ -34,6 +34,10 @@ const TARGETS = [
   { key: 'chapman', queries: ['fruit punch glass', 'cocktail drink glass', 'hibiscus iced tea glass', 'soda drink glass'], w: 900, h: 700, minWidth: 400 },
   { key: 'amala', query: 'amala ewedu soup', w: 900, h: 700, minWidth: 500 },
   { key: 'smallchops', query: 'small chops samosa spring rolls', w: 900, h: 700, minWidth: 500 },
+  { key: 'beer', queries: ['beer bottle glass', 'lager beer bottle', 'cold beer bottles table'], w: 900, h: 700, minWidth: 400 },
+  { key: 'stout', queries: ['stout beer glass', 'dark beer glass', 'black beer bottle'], w: 900, h: 700, minWidth: 400 },
+  { key: 'palmwine', queries: ['palm wine', 'palm wine calabash', 'toddy palm drink', 'coconut palm wine'], w: 900, h: 700, minWidth: 400 },
+  { key: 'wine', queries: ['red wine bottle glass', 'wine bottle table', 'red wine glass'], w: 900, h: 700, minWidth: 400 },
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

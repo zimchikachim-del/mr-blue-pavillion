@@ -1,0 +1,270 @@
+export const RESTAURANT = {
+  name: 'Àsà Nigerian Kitchen',
+  shortName: 'Àsà',
+  tagline: 'Taste the soul of Nigeria',
+  phoneDisplay: '+234 803 593 5314',
+  phone: '+2348035935314',
+  whatsapp: '2348035935314',
+  email: 'hello@asakitchen.ng',
+  addressLines: ['24 Admiralty Way', 'Lekki Phase 1, Lagos', 'Nigeria'],
+  mapsQuery: '24 Admiralty Way, Lekki Phase 1, Lagos, Nigeria',
+  hours: [
+    { days: 'Monday – Thursday', time: '11:00 — 22:00' },
+    { days: 'Friday – Saturday', time: '11:00 — 23:00' },
+    { days: 'Sunday', time: '12:00 — 21:00' },
+  ],
+  deliveryNote: 'Delivery within Lekki, Ikoyi & Victoria Island · 35–50 min',
+};
+
+export const CATEGORIES = [
+  { id: 'signature', label: 'Signature Plates' },
+  { id: 'soups', label: 'Soups & Swallows' },
+  { id: 'grill', label: 'Grill & Suya' },
+  { id: 'chops', label: 'Small Chops' },
+  { id: 'drinks', label: 'Drinks' },
+];
+
+export const DISHES = [
+  {
+    id: 'party-jollof',
+    name: 'Party Jollof Rice',
+    description:
+      'Long-grain rice slow-simmered in a smoky pepper base, served with dodo, coleslaw and grilled chicken.',
+    price: 5500,
+    category: 'signature',
+    image: '/images/jollof.webp',
+    tags: ['Bestseller'],
+    spice: 2,
+    time: '25 min',
+    popular: true,
+  },
+  {
+    id: 'ofada-ayamase',
+    name: 'Ofada Rice & Ayamase',
+    description:
+      'Unpolished local rice with green pepper ayamase stew, boiled egg and assorted beef.',
+    price: 6800,
+    category: 'signature',
+    image: '/images/ofada.webp',
+    tags: ['Local favourite'],
+    spice: 3,
+    time: '30 min',
+    popular: false,
+  },
+  {
+    id: 'efo-riro',
+    name: 'Efo Riro & Semo',
+    description:
+      'Silky spinach stew cooked with locust bean, palm oil and assorted meat, with a soft semo wrap.',
+    price: 6200,
+    category: 'signature',
+    image: '/images/eforiro.webp',
+    tags: [],
+    spice: 2,
+    time: '25 min',
+    popular: false,
+  },
+  {
+    id: 'egusi-pounded-yam',
+    name: 'Egusi & Pounded Yam',
+    description:
+      'Melon-seed soup with goat meat, stockfish and bitter leaf, served with hand-pounded yam.',
+    price: 6500,
+    category: 'soups',
+    image: '/images/egusi.webp',
+    tags: ["Chef's pick"],
+    spice: 2,
+    time: '30 min',
+    popular: true,
+  },
+  {
+    id: 'amala-ewedu',
+    name: 'Amala & Ewedu',
+    description:
+      'Smooth yam-flour amala with ewedu, gbegiri and a rich goat-meat stew. A true Lagos classic.',
+    price: 5800,
+    category: 'soups',
+    image: '/images/amala.webp',
+    tags: [],
+    spice: 1,
+    time: '25 min',
+    popular: false,
+  },
+  {
+    id: 'goat-pepper-soup',
+    name: 'Goat Pepper Soup',
+    description:
+      'Fiery broth of tender goat meat, uziza leaf and calabash nutmeg — our rainy-season ritual.',
+    price: 5200,
+    category: 'soups',
+    image: '/images/peppersoup.webp',
+    tags: ['Hot'],
+    spice: 3,
+    time: '20 min',
+    popular: true,
+  },
+  {
+    id: 'beef-suya',
+    name: 'Yaji Beef Suya',
+    description:
+      'Thin-sliced beef skewers charred over open flame, dusted with house yaji spice and raw onion.',
+    price: 4800,
+    category: 'grill',
+    image: '/images/suya.webp',
+    tags: ['Bestseller'],
+    spice: 3,
+    time: '18 min',
+    popular: true,
+  },
+  {
+    id: 'grilled-tilapia',
+    name: 'Grilled Tilapia',
+    description:
+      'Whole tilapia marinated in ginger, garlic and pepper, grilled until the skin crackles.',
+    price: 8500,
+    category: 'grill',
+    image: '/images/grilledfish.webp',
+    tags: ['Weekend special'],
+    spice: 2,
+    time: '35 min',
+    popular: false,
+  },
+  {
+    id: 'small-chops-platter',
+    name: 'Small Chops Platter',
+    description:
+      'Puff puff, samosa, spring rolls, peppered gizzard and stick meat — built for sharing.',
+    price: 3500,
+    category: 'chops',
+    image: '/images/smallchops.webp',
+    tags: ['Sharing'],
+    spice: 2,
+    time: '15 min',
+    popular: true,
+  },
+  {
+    id: 'puff-puff',
+    name: 'Puff Puff (6 pcs)',
+    description: 'Golden, airy dough balls fried to order with a whisper of nutmeg.',
+    price: 1800,
+    category: 'chops',
+    image: '/images/puffpuff.webp',
+    tags: [],
+    spice: 0,
+    time: '12 min',
+    popular: false,
+  },
+  {
+    id: 'akara-pap',
+    name: 'Akara & Pap',
+    description: 'Crisp bean fritters with warm, lightly sweetened pap. Breakfast, any hour.',
+    price: 1500,
+    category: 'chops',
+    image: '/images/akara.webp',
+    tags: [],
+    spice: 1,
+    time: '12 min',
+    popular: false,
+  },
+  {
+    id: 'dodo',
+    name: 'Dodo & Pepper Dip',
+    description: 'Sweet ripe plantain fried to a caramel edge, with our smoky pepper dip.',
+    price: 1800,
+    category: 'chops',
+    image: '/images/plantain.webp',
+    tags: ['Vegetarian'],
+    spice: 2,
+    time: '10 min',
+    popular: false,
+  },
+  {
+    id: 'moi-moi',
+    name: 'Moi Moi',
+    description: 'Steamed bean pudding with pepper, onion and a hint of smoked fish.',
+    price: 1800,
+    category: 'chops',
+    image: '/images/moimoi.webp',
+    tags: [],
+    spice: 1,
+    time: '15 min',
+    popular: false,
+  },
+  {
+    id: 'zobo',
+    name: 'Chilled Zobo',
+    description: 'Hibiscus, ginger and pineapple steeped slowly, served over ice.',
+    price: 1200,
+    category: 'drinks',
+    image: '/images/zobo.webp',
+    tags: ['House made'],
+    spice: 0,
+    time: '5 min',
+    popular: false,
+  },
+  {
+    id: 'chapman',
+    name: 'Lagos Chapman',
+    description: 'The classic Lagos mocktail — blackcurrant, citrus, bitters and cucumber.',
+    price: 1500,
+    category: 'drinks',
+    image: '/images/chapman.webp',
+    tags: [],
+    spice: 0,
+    time: '5 min',
+    popular: false,
+  },
+];
+
+export const POPULAR_IDS = ['party-jollof', 'beef-suya', 'egusi-pounded-yam', 'small-chops-platter'];
+
+export const REVIEWS = [
+  {
+    name: 'Adaeze O.',
+    role: 'Lekki Phase 1',
+    rating: 5,
+    quote:
+      'The jollof tastes like my mother’s Sunday pot — smoke, pepper, everything. I ordered for eight people and it arrived hot and beautifully packed.',
+  },
+  {
+    name: 'Tunde A.',
+    role: 'Ikoyi',
+    rating: 5,
+    quote:
+      'Suya here is dangerously good. The yaji has that real northern kick and the meat is never dry. My Friday ritual now.',
+  },
+  {
+    name: 'Chiamaka N.',
+    role: 'Victoria Island',
+    rating: 5,
+    quote:
+      'Egusi and pounded yam arrived still steaming. The WhatsApp ordering took me under a minute — no app, no stress.',
+  },
+  {
+    name: 'Ibrahim S.',
+    role: 'Yaba',
+    rating: 4,
+    quote:
+      'Portions are generous and the space is gorgeous — palm green walls, warm lighting, lovely staff. The pepper soup is a must.',
+  },
+  {
+    name: 'Funmi B.',
+    role: 'Lagos Island',
+    rating: 5,
+    quote:
+      'We booked the private corner for a birthday. They handled everything, and the small chops platter disappeared in minutes.',
+  },
+  {
+    name: 'Kelechi E.',
+    role: 'Ajah',
+    rating: 5,
+    quote:
+      'Finally a place that respects amala and ewedu. Tastes homemade, plates like a fine-dining restaurant.',
+  },
+];
+
+export const GALLERY = [
+  { src: '/images/story-1.webp', alt: 'Chef stirring a pot of stew in the Àsà kitchen' },
+  { src: '/images/story-2.webp', alt: 'Nigerian spices and peppers on a wooden table' },
+  { src: '/images/jollof.webp', alt: 'A plate of smoky party jollof rice' },
+];

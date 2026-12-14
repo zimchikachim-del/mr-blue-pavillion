@@ -100,8 +100,13 @@ async function main() {
       let usedQuery = target.query || '';
       for (const query of target.queries || [target.query]) {
         usedQuery = query;
-        const results = await search(query);
-        chosen = pick(results, target);
+        try {
+          const results = await search(query);
+          chosen = pick(results, target);
+        } catch (err) {
+          console.log(`  retry ${target.key} "${query}": ${err.message}`);
+          chosen = null;
+        }
         if (chosen) break;
         await sleep(350);
       }
